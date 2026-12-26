@@ -105,6 +105,7 @@ const Reports = () => {
               {type}
             </option>
           ))}
+        
         </select>
 
       </form>
