@@ -12,7 +12,7 @@ export const publicApi = axios.create({
     withCredentials:true,   
 });
 
-const api = axios.create({
+export const api = axios.create({
     baseURL:BASE_URL,
     withCredentials:true,   
 })

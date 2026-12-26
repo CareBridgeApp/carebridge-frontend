@@ -1,5 +1,5 @@
 import { formatDate } from "../../../../utils/formatDate";
-const ReportsList = ({ reports }) => {
+const ReportsList = ({ reports = [] }) => {
     if (!reports || reports.length === 0) {
     return (
       <div className="h-full w-full flex items-center justify-center p-4">

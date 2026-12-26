@@ -11,6 +11,7 @@ const getTipOfTheDay = () => {
   const year = date.getFullYear();
   const month = date.getMonth();
   const day = date.getDate();
+  
   const dayNumber = Math.floor(Date.UTC(year, month, day) / MS_PER_DAY);
   return healthTips[dayNumber % healthTips.length];
 }

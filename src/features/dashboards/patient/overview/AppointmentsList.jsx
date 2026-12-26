@@ -5,7 +5,7 @@ const STATUS_STYLES = {
   PENDING: "bg-amber-100 text-amber-700",
 };
 
-const AppointmentInfo = ({ appointments }) => {
+const AppointmentsList = ({ appointments = [] }) => {
 
   if (!appointments || appointments.length === 0) {
     return (
@@ -67,4 +67,4 @@ const AppointmentInfo = ({ appointments }) => {
   );
 };
 
-export default AppointmentInfo;
+export default AppointmentsList;

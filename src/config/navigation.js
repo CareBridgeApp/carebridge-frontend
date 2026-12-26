@@ -1,4 +1,4 @@
-import {FileText, Pill, CalendarDays, LineChart, MessageSquare, Users, LayoutDashboard, Search, Bot, File} from 'lucide-react'
+import {FileText, Pill, CalendarDays, Users, LayoutDashboard, Search, Bot, File} from 'lucide-react'
 
 export const patientNav = [
     {label: "Overview", path: "/patient-dashboard", icon: LayoutDashboard, end:true},

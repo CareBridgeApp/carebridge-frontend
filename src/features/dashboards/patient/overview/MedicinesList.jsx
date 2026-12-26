@@ -6,7 +6,7 @@ const COLOR_PALETTE = [
     { bg: "bg-amber-100", color: "text-amber-600" },
     { bg: "bg-purple-100", color: "text-purple-600" },
 ];
-const MedicinesList = ({ medicines }) => {
+const MedicinesList = ({ medicines = [] }) => {
     if (!medicines || medicines.length === 0) {
     return (
       <div className="h-full w-full flex items-center justify-center p-4">

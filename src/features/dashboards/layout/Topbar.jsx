@@ -20,18 +20,18 @@ const Topbar = (props) => {
         </div>
       </div>
 
-      <nav className="flex items-center gap-4 sm:gap-6 md:gap-8 shrink-0 ">
+      <nav className="flex items-center gap-4 sm:gap-6 md:gap-8 shrink-0">
         <button 
         aria-label="Notifications"
         className="flex items-center justify-center text-text hover:text-primary active:scale-95 transition-transform focus:outline-none">
           <Bell className="h-5 w-5 sm:h-6 sm:w-6 shrink-0" />
         </button>
         <button 
-        aria-label="User Profile"
+        aria-label="P"
         className="flex items-center justify-center rounded-full focus:outline-none focus:ring-2 focus:ring-primary/80 active:scale-95 transition-transform">
           <img
             src={defaultAvatar}
-            className="h-8 w-8 rounded-full object-cover border border-transparent shrink-0"
+            className="h-6 w-6 sm:h-7 sm:w-7 rounded-full object-cover border border-transparent shrink-0"
           />
         </button>
 
